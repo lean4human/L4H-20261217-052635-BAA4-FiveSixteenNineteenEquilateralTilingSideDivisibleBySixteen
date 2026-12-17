@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-052635-BAA4-FiveSixteenNineteenEquilateralTilingSideDivisibleBySixteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "50169c2eedf91852c8b80de7f74b8df97331c65bc1a5c56a4310f05218bbfc3f",
+      "source": {
+        "revision": "8ea350b4a55cff383559d02c1f372a5181ab6655",
+        "path": "README.md",
+        "sha256": "cb0a542f944b1cdd61c799e806b68419db64aca668748a65c0b146182bea0402",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Printed and PDF page 6, Section 3.1, Conjecture 1, second sentence, the special case of tile sides five, sixteen and nineteen and divisibility by sixteen. Page 5 defines equiconstructibility and gives the area identity.",
+        "prior_credit": "Yan X Zhang posed the special case in the first arXiv version on December 27, 2025, and retained it in version four. Vico Bonfioli’s Proposition 85, labeled verified on October 5, 2026, yields the divisibility conclusion by specialization. The law of cosines gives the tile’s angle of one hundred twenty degrees. Twice the cosine of the angle opposite side five is thirty-seven divided by nineteen, a rational noninteger. The latter angle is an irrational multiple of pi because twice the cosine of any rational multiple of pi is an algebraic integer."
+      },
+      "reading": {
+        "en": {
+          "statement": "If an equilateral triangle of side length $X>0$ can be tiled by triangles with side lengths $5$, $16$, and $19$, then there exists $m\\in\\mathbb{N}$ with $X=16m$.",
+          "title": "Zhang’s conjecture on divisibility by sixteen for equilateral tilings with tile sides five, sixteen and nineteen",
+          "value": "This target formalizes Zhang’s explicit special case as a necessary divisibility condition for any finite equilateral tiling by the fixed tile."
+        },
+        "zh": {
+          "statement": "如果边长为 $X>0$ 的等边三角形可以用三边长分别为 $5$、$16$、$19$ 的三角形铺成，那么存在 $m\\in\\mathbb{N}$，使得 $X=16m$。",
+          "title": "张氏等边三角形铺砌的十六整除猜想（铺块三边长为五、十六、十九）",
+          "value": "该目标把 Zhang 明确提出的特例形式化为必要的整除条件，适用于这种固定铺块的任意有限等边三角形铺砌。"
+        }
+      }
+    }
+  }
 }
